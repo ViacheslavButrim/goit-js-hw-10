@@ -3,7 +3,7 @@
 }
 .nav {
   display: flex;
-  justify-content: space-between;
+  gap: 120px;
 }
 .nav-logo {
   display: inline-flex;

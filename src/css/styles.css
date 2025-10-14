@@ -15,4 +15,37 @@
 @import url('./vite-promo.css');
 @import url('./badges.css');
 @import url('./back-link.css');
-@import url('./footer.css');
+
+.inp { 
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 20px 0;
+}
+.timer {
+  display: flex;
+justify-content: center;
+gap: 16px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.value {
+  font-size: 32px;
+}
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.delay-ms {
+  display: flex;
+  flex-direction: column;
+}
+.inp{
+ padding: 0 0 0 4px;
+ min-height: 32px;
+}
